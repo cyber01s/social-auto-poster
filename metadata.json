@@ -1,0 +1,6 @@
+{
+  "name": "Social Auto-Poster",
+  "description": "Automatically checks your website feed and cross-posts new content to social media platforms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
